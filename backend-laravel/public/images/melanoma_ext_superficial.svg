@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="24" fill="#fff7ed" />
+  <rect x="120" y="80" width="400" height="200" rx="20" fill="#fecaca" />
+  <ellipse cx="320" cy="180" rx="170" ry="90" fill="#f87171" />
+  <ellipse cx="330" cy="175" rx="120" ry="60" fill="#fcd34d" />
+  <text x="320" y="320" font-family="Arial, Helvetica, sans-serif" font-size="30" text-anchor="middle" fill="#7c2d12">Melanoma de extensión superficial</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="24" fill="#f3f4f6" />
+  <rect x="120" y="100" width="400" height="140" rx="18" fill="#fde68a" />
+  <path d="M150 140 C 210 90, 270 170, 340 140 S 500 170, 530 120" fill="none" stroke="#c2410c" stroke-width="18" />
+  <text x="320" y="320" font-family="Arial, Helvetica, sans-serif" font-size="30" text-anchor="middle" fill="#7c2d12">Léntigo maligno</text>
+</svg>

@@ -1,0 +1,28 @@
+services:
+  app:
+    image: melascan-app:latest
+    container_name: melascan_app
+    restart: unless-stopped
+    working_dir: /var/www/html
+    volumes:
+      - ./:/var/www/html
+    ports:
+      - "8080:8000"
+      - "5173:5173"
+    environment:
+      - APP_ENV=local
+      - APP_DEBUG=true
+      - IA2_URL=http://ia2:8001
+
+  ia2:
+    profiles: ["ia2"]
+    image: melascan/ia2:latest
+    container_name: melascan_ia2
+    restart: unless-stopped
+    expose:
+      - "8001"
+    environment:
+      - MODEL_PATH=/models/facial-segmentation.pt
+      - IA2_PORT=8001
+    volumes:
+      - ./ia2/models:/models:ro

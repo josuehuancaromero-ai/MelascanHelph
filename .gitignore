@@ -1,0 +1,9 @@
+.DS_Store
+.env
+*.sqlite
+vendor/
+node_modules/
+DerivedData/
+build/
+.venv/
+__pycache__/

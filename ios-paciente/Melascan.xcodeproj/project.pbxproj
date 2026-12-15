@@ -1,0 +1,478 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C00100000000000000000001 /* MelascanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000001 /* MelascanApp.swift */; };
+		C00100000000000000000002 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000002 /* AppTheme.swift */; };
+		C00100000000000000000003 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000003 /* User.swift */; };
+		C00100000000000000000004 /* Evaluation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000004 /* Evaluation.swift */; };
+		C00100000000000000000005 /* EvolutionPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000005 /* EvolutionPhoto.swift */; };
+		C00100000000000000000006 /* Appointment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000006 /* Appointment.swift */; };
+		C00100000000000000000007 /* RiskCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000007 /* RiskCalculator.swift */; };
+		C00100000000000000000008 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000008 /* APIService.swift */; };
+		C00100000000000000000009 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000009 /* AuthViewModel.swift */; };
+		C00100000000000000000010 /* EvaluationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000010 /* EvaluationViewModel.swift */; };
+		C00100000000000000000011 /* EvolutionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000011 /* EvolutionViewModel.swift */; };
+		C00100000000000000000012 /* AppointmentsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000012 /* AppointmentsViewModel.swift */; };
+		C00100000000000000000013 /* RiskBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000013 /* RiskBadgeView.swift */; };
+		C00100000000000000000014 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000014 /* CameraPicker.swift */; };
+		C00100000000000000000015 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000015 /* HomeView.swift */; };
+		C00100000000000000000016 /* ABCDEEvaluationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000016 /* ABCDEEvaluationView.swift */; };
+		C00100000000000000000017 /* EvaluationResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000017 /* EvaluationResultView.swift */; };
+		C00100000000000000000018 /* AddEvolutionPhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000018 /* AddEvolutionPhotoView.swift */; };
+		C00100000000000000000019 /* EvolutionGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000019 /* EvolutionGalleryView.swift */; };
+		C00100000000000000000020 /* BookAppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000020 /* BookAppointmentView.swift */; };
+		C00100000000000000000021 /* AppointmentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000021 /* AppointmentsView.swift */; };
+		C00100000000000000000022 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000022 /* ProfileView.swift */; };
+		C00100000000000000000023 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000023 /* LoginView.swift */; };
+		C00100000000000000000024 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000024 /* MainTabView.swift */; };
+		C00100000000000000000026 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000026 /* KeychainHelper.swift */; };
+		C00100000000000000000027 /* NearbyHospitalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000027 /* NearbyHospitalsView.swift */; };
+		C00100000000000000000028 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000028 /* PrivacyPolicyView.swift */; };
+		C00100000000000000000029 /* SplashScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000029 /* SplashScreenView.swift */; };
+		C00100000000000000000025 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B00100000000000000000025 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000007 /* Melascan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Melascan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00100000000000000000001 /* MelascanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelascanApp.swift; sourceTree = "<group>"; };
+		B00100000000000000000002 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		B00100000000000000000003 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		B00100000000000000000004 /* Evaluation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Evaluation.swift; sourceTree = "<group>"; };
+		B00100000000000000000005 /* EvolutionPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvolutionPhoto.swift; sourceTree = "<group>"; };
+		B00100000000000000000006 /* Appointment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appointment.swift; sourceTree = "<group>"; };
+		B00100000000000000000007 /* RiskCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiskCalculator.swift; sourceTree = "<group>"; };
+		B00100000000000000000008 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		B00100000000000000000009 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		B00100000000000000000010 /* EvaluationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvaluationViewModel.swift; sourceTree = "<group>"; };
+		B00100000000000000000011 /* EvolutionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvolutionViewModel.swift; sourceTree = "<group>"; };
+		B00100000000000000000012 /* AppointmentsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentsViewModel.swift; sourceTree = "<group>"; };
+		B00100000000000000000013 /* RiskBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RiskBadgeView.swift; path = Components/RiskBadgeView.swift; sourceTree = "<group>"; };
+		B00100000000000000000014 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CameraPicker.swift; path = Components/CameraPicker.swift; sourceTree = "<group>"; };
+		B00100000000000000000015 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = Home/HomeView.swift; sourceTree = "<group>"; };
+		B00100000000000000000016 /* ABCDEEvaluationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ABCDEEvaluationView.swift; path = Home/ABCDEEvaluationView.swift; sourceTree = "<group>"; };
+		B00100000000000000000017 /* EvaluationResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EvaluationResultView.swift; path = Home/EvaluationResultView.swift; sourceTree = "<group>"; };
+		B00100000000000000000018 /* AddEvolutionPhotoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AddEvolutionPhotoView.swift; path = Evolution/AddEvolutionPhotoView.swift; sourceTree = "<group>"; };
+		B00100000000000000000019 /* EvolutionGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EvolutionGalleryView.swift; path = Evolution/EvolutionGalleryView.swift; sourceTree = "<group>"; };
+		B00100000000000000000020 /* BookAppointmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BookAppointmentView.swift; path = Appointments/BookAppointmentView.swift; sourceTree = "<group>"; };
+		B00100000000000000000021 /* AppointmentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppointmentsView.swift; path = Appointments/AppointmentsView.swift; sourceTree = "<group>"; };
+		B00100000000000000000022 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileView.swift; path = Profile/ProfileView.swift; sourceTree = "<group>"; };
+		B00100000000000000000023 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LoginView.swift; path = Auth/LoginView.swift; sourceTree = "<group>"; };
+		B00100000000000000000024 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = Main/MainTabView.swift; sourceTree = "<group>"; };
+		B00100000000000000000026 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		B00100000000000000000027 /* NearbyHospitalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NearbyHospitalsView.swift; path = Hospitals/NearbyHospitalsView.swift; sourceTree = "<group>"; };
+		B00100000000000000000028 /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PrivacyPolicyView.swift; path = Legal/PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		B00100000000000000000029 /* SplashScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SplashScreenView.swift; path = Components/SplashScreenView.swift; sourceTree = "<group>"; };
+		B00100000000000000000025 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000005 = {
+			isa = PBXGroup;
+			children = (
+				G00100000000000000000001 /* Melascan */,
+				A10000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000007 /* Melascan.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000001 /* Melascan */ = {
+			isa = PBXGroup;
+			children = (
+				G00100000000000000000002 /* App */,
+				G00100000000000000000003 /* Models */,
+				G00100000000000000000004 /* Services */,
+				G00100000000000000000005 /* ViewModels */,
+				G00100000000000000000006 /* Views */,
+				G00100000000000000000007 /* Theme */,
+				B00100000000000000000025 /* Assets.xcassets */,
+			);
+			path = Melascan;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000001 /* MelascanApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000003 /* User.swift */,
+				B00100000000000000000004 /* Evaluation.swift */,
+				B00100000000000000000005 /* EvolutionPhoto.swift */,
+				B00100000000000000000006 /* Appointment.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000007 /* RiskCalculator.swift */,
+				B00100000000000000000008 /* APIService.swift */,
+				B00100000000000000000026 /* KeychainHelper.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000005 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000009 /* AuthViewModel.swift */,
+				B00100000000000000000010 /* EvaluationViewModel.swift */,
+				B00100000000000000000011 /* EvolutionViewModel.swift */,
+				B00100000000000000000012 /* AppointmentsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000024 /* MainTabView.swift */,
+				B00100000000000000000013 /* RiskBadgeView.swift */,
+				B00100000000000000000014 /* CameraPicker.swift */,
+				B00100000000000000000015 /* HomeView.swift */,
+				B00100000000000000000016 /* ABCDEEvaluationView.swift */,
+				B00100000000000000000017 /* EvaluationResultView.swift */,
+				B00100000000000000000018 /* AddEvolutionPhotoView.swift */,
+				B00100000000000000000019 /* EvolutionGalleryView.swift */,
+				B00100000000000000000020 /* BookAppointmentView.swift */,
+				B00100000000000000000021 /* AppointmentsView.swift */,
+				B00100000000000000000022 /* ProfileView.swift */,
+				B00100000000000000000023 /* LoginView.swift */,
+				B00100000000000000000027 /* NearbyHospitalsView.swift */,
+				B00100000000000000000028 /* PrivacyPolicyView.swift */,
+				B00100000000000000000029 /* SplashScreenView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000007 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				B00100000000000000000002 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000001 /* Melascan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000000000000000000000A /* Build configuration list for PBXNativeTarget "Melascan" */;
+			buildPhases = (
+				A10000000000000000000002 /* Sources */,
+				A10000000000000000000004 /* Frameworks */,
+				A10000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Melascan;
+			productName = Melascan;
+			productReference = A10000000000000000000007 /* Melascan.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000008 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A10000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000009 /* Build configuration list for PBXProject "Melascan" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000005;
+			productRefGroup = A10000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000001 /* Melascan */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00100000000000000000025 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00100000000000000000001 /* MelascanApp.swift in Sources */,
+				C00100000000000000000002 /* AppTheme.swift in Sources */,
+				C00100000000000000000003 /* User.swift in Sources */,
+				C00100000000000000000004 /* Evaluation.swift in Sources */,
+				C00100000000000000000005 /* EvolutionPhoto.swift in Sources */,
+				C00100000000000000000006 /* Appointment.swift in Sources */,
+				C00100000000000000000007 /* RiskCalculator.swift in Sources */,
+				C00100000000000000000008 /* APIService.swift in Sources */,
+				C00100000000000000000009 /* AuthViewModel.swift in Sources */,
+				C00100000000000000000010 /* EvaluationViewModel.swift in Sources */,
+				C00100000000000000000011 /* EvolutionViewModel.swift in Sources */,
+				C00100000000000000000012 /* AppointmentsViewModel.swift in Sources */,
+				C00100000000000000000013 /* RiskBadgeView.swift in Sources */,
+				C00100000000000000000014 /* CameraPicker.swift in Sources */,
+				C00100000000000000000015 /* HomeView.swift in Sources */,
+				C00100000000000000000016 /* ABCDEEvaluationView.swift in Sources */,
+				C00100000000000000000017 /* EvaluationResultView.swift in Sources */,
+				C00100000000000000000018 /* AddEvolutionPhotoView.swift in Sources */,
+				C00100000000000000000019 /* EvolutionGalleryView.swift in Sources */,
+				C00100000000000000000020 /* BookAppointmentView.swift in Sources */,
+				C00100000000000000000021 /* AppointmentsView.swift in Sources */,
+				C00100000000000000000022 /* ProfileView.swift in Sources */,
+				C00100000000000000000023 /* LoginView.swift in Sources */,
+				C00100000000000000000024 /* MainTabView.swift in Sources */,
+				C00100000000000000000026 /* KeychainHelper.swift in Sources */,
+				C00100000000000000000027 /* NearbyHospitalsView.swift in Sources */,
+				C00100000000000000000028 /* PrivacyPolicyView.swift in Sources */,
+				C00100000000000000000029 /* SplashScreenView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 547H4PR5VF;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Melascan/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Melascan;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Melascan necesita acceso a la cámara para fotografiar lesiones o lunares y evaluar el riesgo clínico.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Melascan necesita tu ubicación para mostrarte los hospitales y centros dermatológicos más cercanos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Melascan necesita acceso a tu galería para seleccionar imágenes de lesiones cutáneas.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.melascan.patient;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 547H4PR5VF;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Melascan/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Melascan;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Melascan necesita acceso a la cámara para fotografiar lesiones o lunares y evaluar el riesgo clínico.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Melascan necesita tu ubicación para mostrarte los hospitales y centros dermatológicos más cercanos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Melascan necesita acceso a tu galería para seleccionar imágenes de lesiones cutáneas.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.melascan.patient;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000009 /* Build configuration list for PBXProject "Melascan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000B /* Debug */,
+				A1000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000000A /* Build configuration list for PBXNativeTarget "Melascan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000D /* Debug */,
+				A1000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000008 /* Project object */;
+}

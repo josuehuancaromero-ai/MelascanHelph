@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320">
+  <rect width="540" height="320" rx="20" fill="#eff6ff" />
+  <circle cx="270" cy="170" r="95" fill="#93c5fd" />
+  <line x1="90" y1="170" x2="450" y2="170" stroke="#1d4ed8" stroke-width="10" stroke-linecap="round" />
+  <text x="270" y="130" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#1d4ed8" text-anchor="middle">6 mm</text>
+  <text x="270" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#111827">Diámetro</text>
+  <text x="270" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#475569">Tamaño mayor a 6 mm</text>
+</svg>

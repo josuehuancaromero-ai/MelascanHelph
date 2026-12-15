@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Monitorea el estado y el historial de lecturas de tu ESP32.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Pulso · Monitor ESP32</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="supabase.js" defer></script>
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#" aria-label="Pulso, inicio">
+        <span class="brand-icon" data-icon="activity" aria-hidden="true"></span>
+        <span>Pulso<span class="brand-divider"></span><small>Monitor ESP32</small></span>
+      </a>
+      <nav class="top-actions" aria-label="Cuenta">
+        <span class="mode-chip" id="mode-chip"><i></i> Demostración</span>
+        <button type="button" class="button button-primary" id="connect"><span data-icon="login" aria-hidden="true"></span> Conectar a Supabase</button>
+        <button type="button" class="button button-quiet" id="signout" hidden><span data-icon="logout" aria-hidden="true"></span> Cerrar sesión</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page" id="main">
+    <div class="page-heading">
+      <div>
+        <h1>Monitoreo ambiental</h1>
+        <p>Estado y lecturas de tus sensores ESP32.</p>
+      </div>
+      <div class="device-control">
+        <label for="device">Dispositivo</label>
+        <div class="select-wrap">
+          <span data-icon="chip" aria-hidden="true"></span>
+          <select id="device"><option value="esp32-demo">ESP32 de demostración</option></select>
+          <span data-icon="chevron" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="notice demo-notice" id="demo-notice">
+      <span data-icon="info" aria-hidden="true"></span>
+      <p>Estás viendo <strong>datos de demostración.</strong></p>
+      <button class="text-button" id="pause-demo" type="button" aria-pressed="false">Simular pausa de envío</button>
+    </div>
+
+    <div class="notice error-notice" id="app-notice" role="status" hidden>
+      <span data-icon="warning" aria-hidden="true"></span>
+      <p id="app-notice-text"></p>
+      <button class="text-button" id="retry" type="button">Reintentar</button>
+    </div>
+
+    <section class="status-card" id="status-card" data-tone="idle" aria-label="Estado del dispositivo">
+      <canvas class="status-decoration" id="wave" aria-hidden="true"></canvas>
+      <div class="status-content">
+        <span class="status-symbol" id="status-icon" data-icon="activity" aria-hidden="true"></span>
+        <div>
+          <p class="status-label">Estado del dispositivo</p>
+          <p class="status-title" id="status-title" aria-live="polite">Cargando lecturas</p>
+          <p class="status-copy" id="status-copy">Consultando el último reporte.</p>
+        </div>
+      </div>
+      <div class="last-report">
+        <span data-icon="clock" aria-hidden="true"></span>
+        <div><span>Último reporte</span><time id="last-report">—</time><small id="report-age"></small></div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Última lectura" id="metrics">
+      <article class="metric">
+        <div class="metric-heading"><span class="metric-icon violet" data-icon="thermo" aria-hidden="true"></span><h2>Temperatura</h2></div>
+        <p class="metric-value"><span id="temperature">—</span><span class="unit">°C</span></p>
+        <p class="metric-meta" id="temperature-detail">DHT22</p>
+      </article>
+      <article class="metric">
+        <div class="metric-heading"><span class="metric-icon cyan" data-icon="drop" aria-hidden="true"></span><h2>Humedad</h2></div>
+        <p class="metric-value"><span id="humidity">—</span><span class="unit">%</span></p>
+        <p class="metric-meta" id="humidity-detail">Humedad relativa</p>
+      </article>
+      <article class="metric">
+        <div class="metric-heading"><span class="metric-icon amber" data-icon="wind" aria-hidden="true"></span><h2>Gas</h2></div>
+        <p class="metric-value metric-state" id="gas">—</p>
+        <p class="metric-meta">Sensor MQ-2</p>
+      </article>
+      <article class="metric">
+        <div class="metric-heading"><span class="metric-icon rose" data-icon="bell" aria-hidden="true"></span><h2>Alarma</h2></div>
+        <p class="metric-value metric-state" id="alarm">—</p>
+        <p class="metric-meta" id="alarm-detail">Alarma local</p>
+      </article>
+    </section>
+
+    <section class="history" aria-labelledby="history-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="history-title">Historial de lecturas</h2>
+          <p id="history-detail">Temperatura y humedad en el tiempo.</p>
+        </div>
+        <div class="ranges" role="group" aria-label="Rango del historial">
+          <button type="button" data-range="1h" aria-pressed="false">1 h</button>
+          <button type="button" data-range="24h" aria-pressed="true">24 h</button>
+          <button type="button" data-range="7d" aria-pressed="false">7 días</button>
+          <button type="button" data-range="30d" aria-pressed="false">30 días</button>
+        </div>
+      </div>
+
+      <div class="notice error-notice" id="history-notice" role="status" hidden>
+        <span data-icon="warning" aria-hidden="true"></span><p id="history-notice-text"></p>
+        <button class="text-button" id="retry-history" type="button">Reintentar</button>
+      </div>
+
+      <div class="charts">
+        <article class="chart-card">
+          <div class="chart-heading"><h3><span class="chart-dot chart-dot-violet"></span>Temperatura</h3><span class="chart-unit">°C</span></div>
+          <div class="plot">
+            <canvas id="temperature-chart" role="img" aria-label="Gráfica histórica de temperatura"></canvas>
+            <span class="plot-empty" id="temperature-empty">Cargando historial…</span>
+            <div class="chart-tooltip" id="temperature-tooltip" hidden></div>
+          </div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-heading"><h3><span class="chart-dot chart-dot-cyan"></span>Humedad relativa</h3><span class="chart-unit">%</span></div>
+          <div class="plot">
+            <canvas id="humidity-chart" role="img" aria-label="Gráfica histórica de humedad relativa"></canvas>
+            <span class="plot-empty" id="humidity-empty">Cargando historial…</span>
+            <div class="chart-tooltip" id="humidity-tooltip" hidden></div>
+          </div>
+        </article>
+      </div>
+
+      <article class="table-card">
+        <div class="table-heading">
+          <h3 id="table-title">Últimas lecturas</h3>
+          <label class="event-filter"><input type="checkbox" id="alarm-filter"> Solo alarmas</label>
+        </div>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-title">
+          <table>
+            <thead><tr><th scope="col">Fecha y hora</th><th scope="col">Estado</th><th scope="col">Temperatura</th><th scope="col">Humedad</th><th scope="col">Gas</th></tr></thead>
+            <tbody id="history-rows"><tr><td colspan="5">Cargando historial…</td></tr></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <footer>Las horas se muestran en la zona horaria de tu navegador.</footer>
+  </main>
+
+  <dialog id="login-dialog" aria-labelledby="login-title">
+    <form id="login-form">
+      <button type="button" class="icon-button close-dialog" id="close-dialog" aria-label="Cerrar"><span data-icon="close" aria-hidden="true"></span></button>
+      <span class="brand-icon login-symbol" data-icon="login" aria-hidden="true"></span>
+      <h2 id="login-title">Conectar a Supabase</h2>
+      <p>Inicia sesión con una cuenta de Supabase autorizada para ver las lecturas de tu ESP32.</p>
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" autocomplete="username" required>
+      <label for="password">Contraseña</label>
+      <input type="password" id="password" name="password" autocomplete="current-password" required>
+      <p id="login-error" role="alert" hidden></p>
+      <button type="submit" class="button button-primary" id="login-submit">Iniciar sesión</button>
+    </form>
+  </dialog>
+</body>
+</html>
